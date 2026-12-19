@@ -1,4 +1,4 @@
-# AI-Guided Learning
+# Tutor de aprendizagem contínua com IA
 
 Metodologia de aprendizagem contínua com inteligência artificial como tutora, baseada em sessões curtas, progressivas e adaptáveis.
 
@@ -53,6 +53,19 @@ Essa divisão é adaptável. Uma sessão de 10 minutos por dia representa aproxi
 A IA pode produzir informações incorretas, referências inexistentes ou explicações imprecisas. Verifique informações relevantes em fontes confiáveis. O acompanhamento depende dos dados registrados na conversa ou de um checkpoint compartilhado: o prompt não garante memória persistente nem agenda lembretes automaticamente.
 
 Uma trilha curta favorece a constância, mas não substitui a prática extensa, laboratórios, leitura especializada ou orientação profissional quando necessários.
+
+## Contexto da experiência original: criptografia
+
+As notícias sobre pesquisas de segurança realizadas com IA e a transição à criptografia pós-quântica motivaram o estudo. As referências abaixo ajudam a contextualizar o tema:
+
+- [NIST — Comunicado sobre pesquisas recentes em segurança criptográfica (03/12/2026)](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security).
+- [OpenAI e Anthropic — Comunicado conjunto sobre avanços recentes em criptografia (05/12/2026, em português)](https://openai.com/pt-BR/index/joint-statement-recent-advances-cryptography/).
+- [NIST — Orientações para a transição aos padrões de criptografia pós-quântica](https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography).
+- [Financial Times — Pesquisador relata avanços teóricos em pesquisa criptográfica assistida por IA (16/12/2026)](https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23).
+
+Essas notícias não demonstram uma quebra generalizada da criptografia em uso. O propósito do tutor é educacional, voltado aos fundamentos, à compreensão dos mecanismos e à segurança defensiva; implementações didáticas não devem ser utilizadas para proteger dados em produção.
+
+[Voltar ao catálogo de prompts](../README.md).
 
 ## Contribuições
 
